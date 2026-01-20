@@ -1,0 +1,21 @@
+{
+  "name": "algotradex",
+  "version": "1.0.0",
+  "description": "Premium Forex Trading Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "keywords": [
+    "trading",
+    "forex",
+    "signals",
+    "dashboard"
+  ],
+  "author": "AlgoTradeX",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
